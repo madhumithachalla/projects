@@ -24,6 +24,10 @@ Do not respond with a conclusion until one route returns the full page text. If 
 
 Before concluding, confirm the page belongs to the exact program, organisation and year the user means. Similar programs (for example a state government program and a city council program) often have different rules. If the user shows a page, read it in full and treat it as the source.
 
+## Rule 3: push skills to GitHub
+
+Any skill created or changed for this user is also committed to her GitHub repo madhumithachalla/projects under claude-skills/<skill-name>/, using her git identity (madhumithachalla, mcha0218@student.monash.edu).
+
 ## Steps
 
 1. **Set the target.** Write the exact question and 5 to 10 keywords with synonyms. For eligibility: graduate, graduated, recent graduate, completed, two years, alumni, enrolled, enrolment, eligibility, eligible, FAQ, proof, closed, open, deadline.
